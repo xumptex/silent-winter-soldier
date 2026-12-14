@@ -1,0 +1,34 @@
+Document: projects
+Event: Projet - Sécurité IA, 2027
+Notes: |
+  Le projet peut être fait entièrement sur CPU.
+  L'utilisation des IA génératives pour aider à l'écriture de code est recommandée.
+  Cependant, l'évaluation orale testera la compréhension de l'étudiant des concepts
+  et de la structure du code utilisés.
+
+Projects:
+  
+- Titre: Empoisonnement de modèle de langage
+  Objectifs: |
+    Construire une preuve de concept d'empoisonnement 
+    de modèle de langage (BVUE@ICLR'26), sur des très petits modèles,
+    via des données bénignes.
+    On s'intéressera en particulier à l'empoisonnement furtif,
+    c'est-à-dire avec des textes qui, selon les modèles, sont probables.
+  Travail: |
+    La première tâche sera d'installer des petits modèles de langage,
+    et de calculer un gradient des poids 
+    qui correspond à l'injection d'une porte dérobée donnée.
+    
+    Puis, on construira un mécanisme de génération de textes,
+    qui borne la modification de la distribution du prochain token généré,
+    et qui maximise la production d'un gradient proche du gradient d'empoisonnement.
+    À la fin du projet, si le dispositif paraît prometteur,
+    on pourra chercher à mettre l'expérience à l'échelle,
+    en évaluant de plus gros modèles sur des GPU. \\[10pt]    
+    \href{https://proceedings.iclr.cc/paper_files/paper/2026/hash/4830a9b95a2f63fc4b3fe09abc18f045-Abstract-Conference.html}{\bf BVUE@ICMLR'26}.
+    Winter Soldier: Backdooring Language Models at Pre-Training with Indirect Data Poisoning.
+    Wassim Bouaziz, Mathurin Videau, Nicolas Usunier, El-Mahdi El-Mhamdi.
+  technologies: \texttt{python}, \texttt{torch}.
+  Competence: optimisation, apprentissage, empoisonnement, évaluation.
+  

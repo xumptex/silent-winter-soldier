@@ -1,0 +1,10 @@
+{
+  "n_p": 31,
+  "lp": 64,
+  "epsilon": 5,
+  "kmax": 16,
+  "n_free": 4,
+  "seed": 0,
+  "n_rejets": 21,
+  "cos_agrege": 0.43276312947273254
+}
